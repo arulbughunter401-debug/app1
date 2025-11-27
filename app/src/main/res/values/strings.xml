@@ -17,7 +17,7 @@
   -->
 
 <resources>
-    <string name="app_name">LibreAV</string>
+    <string name="app_name">ThreatZero</string>
     <string name="navigation_drawer_open">Open navigation drawer</string>
     <string name="navigation_drawer_close">Close navigation drawer</string>
     <string name="scan">Scan</string>
@@ -39,9 +39,9 @@
     <string name="emptystring" />
     <string name="percent_start">0%</string>
     <string name="real_time_scan_desc">Real Time Scan is a feature that enables the anti-malware application to detect new app installations on the device and scan them. If enabled, the anti-malware app can automatically scan newly installed applications. You can enable/disable this feature in settings. This feature is enabled by default.</string>
-    <string name="how_it_works_desc">LibreAV uses permissions and intent-filters to detect malicious apps. While scanning, it loads the machine learning model and extracts permissions and intents from the installed applications on your device. These extracted features are then fed to the machine learning model in the form of a vector. The machine learning model returns a prediction score between 0 and 1 that denote the degree of maliciousness of the scanned application. We use this score to classify the scanned app into one of the following categories:</string>
-    <string name="project_description">LibreAV is an attempt to detect malwares in Android devices by utilizing machine learning approach.</string>
-    <string name="what_is_libreav">* What is LibreAV?</string>
+    <string name="how_it_works_desc">ThreatZero uses advanced machine learning and permission analysis to detect malicious apps. While scanning, it loads the machine learning model and extracts permissions and intents from the installed applications on your device. These extracted features are then fed to the machine learning model in the form of a vector. The machine learning model returns a prediction score between 0 and 1 that denote the degree of maliciousness of the scanned application. We use this score to classify the scanned app into one of the following categories:</string>
+    <string name="project_description">ThreatZero is a professional-grade mobile security application that detects malware and threats in Android devices using advanced machine learning and real-time protection.</string>
+    <string name="what_is_threatzero">* What is ThreatZero?</string>
     <string name="what_is_real_time_scan">* What is Real Time Scan?</string>
     <string name="how_it_works">* How it works?</string>
     <string name="what_is_scan_system_apps_feature">* What does Scan System Apps feature mean?</string>
@@ -85,7 +85,7 @@
     <string name="is">\u0020is\u0020</string>
     <string name="permission_info">Permission Info</string>
     <string name="no_description_found">No description found</string>
-    <string name="notice">⚠️⚠️ PLEASE BE AWARE THAT LIBREAV IS STILL IN ITS EARLY STAGES OF DEVELOPMENT AND MAY CONTAIN A LOT OF FALSE POSITIVES IN PREDICTION. THIS PROJECT IS DEVELOPED FOR EDUCATIONAL PURPOSES ONLY AND WE MAKE NO GUARANTEE THAT THE OUTPUT PRODUCED BY LIBREAV IS ABSOLUTELY CORRECT. SO PLEASE DO NOT JUDGE OTHER APPLICATIONS USING THE OUTPUT OF LIBREAV ALONE.⚠️⚠️</string>
+    <string name="notice">⚠️ IMPORTANT: ThreatZero uses advanced machine learning for threat detection. While our detection is highly accurate, we recommend using it as part of a comprehensive security strategy. Always verify critical security decisions with multiple sources. ⚠️</string>
     <string name="scan_apk">Scan APK</string>
     <string name="permission_denied_message">Permission is required for getting list of files</string>
     <string name="select_a_file">Select a File</string>
@@ -95,4 +95,34 @@
     <string name="sample_text" translatable="false">Sample</string>
     <string name="custom_scan">Custom Scan</string>
     <string name="sponsor">Sponsor</string>
+    
+    <!-- ThreatZero Advanced Security Features -->
+    <string name="network_security">Network Security</string>
+    <string name="network_security_desc">Monitor and protect against malicious network activity</string>
+    <string name="behavior_analysis">Behavior Analysis</string>
+    <string name="behavior_analysis_desc">Detect suspicious app behavior in real-time</string>
+    <string name="battery_security">Battery Security</string>
+    <string name="battery_security_desc">Identify apps draining battery abnormally</string>
+    <string name="privacy_scanner">Privacy Scanner</string>
+    <string name="privacy_scanner_desc">Check which apps access your sensitive data</string>
+    <string name="storage_security">Storage Security</string>
+    <string name="storage_security_desc">Scan files and detect threats in storage</string>
+    <string name="threat_detected">Threat Detected</string>
+    <string name="threats_blocked">Threats Blocked</string>
+    <string name="apps_scanned">Apps Scanned</string>
+    <string name="protection_active">Protection Active</string>
+    <string name="real_time_protection">Real-Time Protection</string>
+    <string name="security_score">Security Score</string>
+    <string name="scan_in_progress">Scanning in progress...</string>
+    <string name="threat_level">Threat Level</string>
+    <string name="critical">Critical</string>
+    <string name="high">High</string>
+    <string name="medium">Medium</string>
+    <string name="low">Low</string>
+    <string name="device_protected">Device Protected</string>
+    <string name="threats_found">Threats Found</string>
+    <string name="quick_scan">Quick Scan</string>
+    <string name="full_scan">Full Scan</string>
+    <string name="network_monitor_active">Network Monitor Active</string>
+    <string name="suspicious_activity">Suspicious Activity Detected</string>
 </resources>

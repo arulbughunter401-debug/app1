@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Outer shield shape -->
+    <path
+        android:fillColor="#8B0000"
+        android:pathData="M100,10 L170,40 L170,90 Q170,150 100,190 Q30,150 30,90 L30,40 Z" />
+    
+    <!-- Inner shield with gradient effect -->
+    <path
+        android:fillColor="#DC143C"
+        android:pathData="M100,20 L160,45 L160,90 Q160,145 100,180 Q40,145 40,90 L40,45 Z" />
+    
+    <!-- Center highlight -->
+    <path
+        android:fillColor="#FF4444"
+        android:pathData="M100,30 L150,50 L150,90 Q150,135 100,165 Q50,135 50,90 L50,50 Z"
+        android:fillAlpha="0.3" />
+    
+    <!-- Shield border -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M100,20 L160,45 L160,90 Q160,145 100,180 Q40,145 40,90 L40,45 Z"
+        android:strokeAlpha="0.5" />
+</vector>

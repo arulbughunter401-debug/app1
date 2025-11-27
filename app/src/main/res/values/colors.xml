@@ -18,12 +18,47 @@
   -->
 
 <resources>
-    <color name="colorPrimary">#2196F3</color>
-    <color name="colorPrimaryDark">#1768A8</color>
-    <color name="colorAccent">#D81B60</color>
-    <color name="progressBgColor">#03A9F4</color>
-    <color name="itembgcolor">#BFBFBF</color>
-    <color name="mainTextColor">#000000</color>
-    <color name="bgColor">#FFFFFF</color>
-    <color name="secondaryTextColor">#333333</color>
+    <!-- ThreatZero Primary Brand Colors -->
+    <color name="colorPrimary">#DC143C</color>          <!-- Crimson Red -->
+    <color name="colorPrimaryDark">#8B0000</color>      <!-- Dark Red -->
+    <color name="colorAccent">#FF4444</color>           <!-- Bright Red Accent -->
+    
+    <!-- Background Colors -->
+    <color name="bgColor">#0C0C0C</color>               <!-- Deep Black -->
+    <color name="bgColorLight">#1A1A1A</color>          <!-- Slightly lighter black -->
+    <color name="cardBackground">#1F1F1F</color>        <!-- Card background -->
+    <color name="surfaceColor">#252525</color>          <!-- Surface color -->
+    
+    <!-- Text Colors -->
+    <color name="mainTextColor">#FFFFFF</color>         <!-- White text -->
+    <color name="textPrimary">#FFFFFF</color>           <!-- Primary text -->
+    <color name="textSecondary">#B0B0B0</color>         <!-- Secondary text -->
+    <color name="secondaryTextColor">#B0B0B0</color>    <!-- Gray text -->
+    <color name="textDanger">#FF4444</color>            <!-- Red for threats -->
+    
+    <!-- Progress & Item Colors -->
+    <color name="progressBgColor">#DC143C</color>       <!-- Red progress -->
+    <color name="itembgcolor">#2A2A2A</color>          <!-- Dark item background -->
+    
+    <!-- Gradient Colors -->
+    <color name="gradientStart">#DC143C</color>         <!-- Red -->
+    <color name="gradientMiddle">#B01030</color>        <!-- Mid Red -->
+    <color name="gradientEnd">#8B0000</color>           <!-- Dark Red -->
+    
+    <!-- Status Colors -->
+    <color name="statusSafe">#00C853</color>            <!-- Green - Safe -->
+    <color name="statusRisky">#FFA726</color>           <!-- Orange - Risky -->
+    <color name="statusMalware">#FF4444</color>         <!-- Red - Malware -->
+    <color name="statusUnknown">#9E9E9E</color>         <!-- Gray - Unknown -->
+    
+    <!-- 3D Effect & Shadow Colors -->
+    <color name="shadowDark">#000000</color>
+    <color name="shadowLight">#40FFFFFF</color>
+    <color name="elevation">#30DC143C</color>           <!-- Red elevation shadow -->
+    <color name="elevationStrong">#50DC143C</color>     <!-- Stronger elevation -->
+    
+    <!-- Transparency Variants -->
+    <color name="redTransparent">#30DC143C</color>
+    <color name="blackTransparent">#80000000</color>
+    <color name="whiteTransparent">#40FFFFFF</color>
 </resources>
